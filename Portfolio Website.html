@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=\, initial-scale=1.0">
+  <title>Portfolio</title>
+  <link rel="stylesheet" href="Style.css">
+      <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!--Navigation Bar-->
+  <nav>
+    <div class="logo"><b><p style="background: linear-gradient(to right, #b700ff, #0000ff);-webkit-background-clip: text; color: transparent;">
+      <span style="font-size: 30px; margin-right: -6px;">P</span>
+      <span style="font-size: 20px;    letter-spacing: 2px;">ortfolio</span></p></b>
+    </div>
+    <div class="nav">
+      <a href="incomplete.html">About Me</a>
+      <a href="#pic">Home Page</a>
+      <a href="#blog">Blogpost</a>
+      <a href="#form">Contact Me</a>
+    </div>
+
+    
+    <div class="contain">
+      <div class="hamburger-menu" id="hamburger-menu">
+        <div class="line"></div>
+        <div class="line"></div>
+        <div class="line"></div>
+      </div>
+
+      <div class="navLinks" id="navLinks">
+      <a href="">About Me</a>
+      <a href="">Home Page</a>
+      <a href="">Blogpost</a>
+      <a href="#form">Contact Me</a>
+    </div>
+
+    </div>
+
+    <script>
+        document.getElementById("hamburger-menu").addEventListener("click", function() {
+        const navLinks = document.getElementById("navLinks");
+        if (navLinks.style.display === "flex") {
+        navLinks.style.display = "none";
+        } else {
+        navLinks.style.display = "flex";
+        }
+        });
+    </script>
+
+  </nav>
+  <main>
+    <!--Main Area 1-->
+    <div class="text1">
+      <h1>Hello, I'm <br>Nithika Geesara</h1>
+      <p>I'm a student and aspiring web developer. 
+    I’m passionate about learning <strong>front-end development</strong> and building 
+    projects that improve my skills in <strong>HTML, CSS, and JavaScript</strong>. 
+    <br><br>
+    <div class="button1">
+      <a href="incomplete.html" style="color: aliceblue; font-size: 14px;">Academic <br>Qualifications</a>
+    </div>
+    </div>
+
+    <div class="pic">
+      <img src="profile.jpg" width="350rem">
+    </div>
+  </main>
+  <!--Skill Area-->
+  <div class="area2">
+    <h1>Skills</h1>
+      <div class="skill">
+          
+        <div class="skill1">
+          <h4>Frontend Development</h4>
+          <img src="frd.jpg" alt="" width="140px" style="border-radius: 100%;">
+          <p>Skilled in building modern, responsive, and user-friendly web interfaces using semantic HTML, styled with CSS (Flexbox, Grid, animations), and enhanced with interactive functionality through JavaScript.</p>
+          <div class="parentbar1">
+            <div class="childbar1"></div>
+          </div>
+        </div>
+        <div class="skill2">
+          <h4>Graphic Designing</h4>
+          <img src="grp.jpg" alt="" width="200px">
+          <p>Experienced in creating visually appealing designs that combine creativity with functionality. Skilled in layout design, color theory, and typography to craft graphics, logos, and visual assets that enhance brand identity and user experience.</p>
+          <div class="parentbar2">
+            <div class="childbar2"></div>
+          </div>
+        </div>
+        <div class="skill3">
+          <h4>Article Writing</h4>
+          <img src="crw.jpg" alt="" width="250px">
+          <p>Proficient in writing clear, engaging, and well-structured articles tailored for different audiences. Strong ability to research, simplify complex topics, and deliver content that is informative, creative, and impactful.</p>
+          <div class="parentbar3">
+            <div class="childbar3"></div>
+          </div>
+        </div>
+    </div>
+  </div><br>
+  <!--Projects done by me-->
+  <div class="pro">
+    <h1 style="text-align: center;">Previous Projects</h1><br><br>
+    <div class="webdev">
+      <h3>HTML+CSS+JS</h3><br>
+      <a href="incomplete.html"><img src="pro1.png" alt="" width="400px" style="border-radius: 15px;"></a>
+    </div><br>
+    <div class="blog" id="blog">
+      <div class="textbox">
+        <h3>Blogpost</h3><br>
+        <b><i><p style="font-size: large;">The Ultimate Beginner’s Guide to Web Development in 2025</p></i></b><br>
+        <p style="background-color: #d3d3ff; padding: 10px; border-radius: 8px;">Ever wondered how your favorite websites work? Whether it’s a personal blog, a social media platform, or an online store, they all run on the same core principles of web development. The good news? You don’t need a computer science degree to get started — just curiosity and the right roadmap will be enough.</p><br>
+        <div class="read"><a href="https://medium.com/@nithika810/the-ultimate-beginners-guide-to-web-development-in-2025-ac0ce9784305"><p style="background-color: rgba(114, 252, 252, 0.284); width: 90px; border-radius: 5px; text-align: center;">Read More...</p></a></div>
+      </div>
+    </div>
+  </div><br>
+  <div id="form">
+    <h2>Contact Me</h2>
+    <form id="form">
+      <input type="text" id="name" name="name" placeholder="Your name"><br><br>
+      <input type="email" id="email" name="email" placeholder="Example@email.com"><br><br>
+      <input type="text" id="subject" name="subject" placeholder="Subject"><br><br>
+      <textarea id="message" placeholder="Your Message" rows="8" cols="50"></textarea><br><br>
+      <button type="submit" id="submit" value="submit">Send </button>
+    </form>
+    <p id="success">Thank you. You'll be contacted after few hours.</p>
+    <script>
+
+document.getElementById("form").addEventListener("submit", function(e) {
+e.preventDefault(); // Prevent actual form submission
+
+document.getElementById("success").style.display = "block";
+
+document.getElementById("form").reset();
+});
+</script>
+  </div>
+<footer>
+  <p style="color: aliceblue; text-align: center;">&copy; 2025. All rights reserved</p>
+</footer>
+
+</body>
+</html>
